@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Fadliansyah Alif Rifaldi</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">My-Portofolio<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#certificates">Sertifikat</a></li> 
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="greeting">Halo, saya</p>
+        <h1>Fadliansyah Alif Rifaldi</h1>
+        <h2>Sysadmin &amp; Cyber Security Enthusiast</h2>
+        <p class="desc">
+          Berfokus pada pengelolaan server, keamanan sistem, dan infrastruktur IT
+          yang andal. Saya senang membangun lingkungan yang aman, stabil, dan efisien.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://cdn.phototourl.com/anon/2026-11-29-c109d222-924d-45ad-816b-3f2b09dcc5ea.jpg" alt="Foto Profil">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-content">
+        <p>
+          Saya seorang Sysadmin yang juga memiliki ketertarikan besar di bidang
+          Cyber Security. Keseharian saya berkutat dengan konfigurasi server,
+          monitoring sistem, hardening, serta memastikan layanan berjalan aman
+          dan minim downtime. Saya percaya infrastruktur yang baik dibangun dari
+          kebiasaan kecil: dokumentasi rapi, backup rutin, dan monitoring yang konsisten.
+        </p>
+        <div class="about-info">
+          <div><strong>Nama:</strong> Fadliansyah Alif Rifaldi</div>
+          <div><strong>Bidang:</strong> Sysadmin &amp; Cyber Security</div>
+          <div><strong>Lokasi:</strong> Indonesia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Skill</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><span>Linux Server (Ubuntu/CentOS)</span><div class="bar"><div class="fill" data-width="90%"></div></div></div>
+        <div class="skill-card"><span>Networking (TCP/IP, Firewall)</span><div class="bar"><div class="fill" data-width="85%"></div></div></div>
+        <div class="skill-card"><span>Bash Scripting</span><div class="bar"><div class="fill" data-width="80%"></div></div></div>
+        <div class="skill-card"><span>Docker &amp; Containerization</span><div class="bar"><div class="fill" data-width="78%"></div></div></div>
+        <div class="skill-card"><span>Monitoring (Zabbix/Grafana)</span><div class="bar"><div class="fill" data-width="82%"></div></div></div>
+        <div class="skill-card"><span>Security Hardening</span><div class="bar"><div class="fill" data-width="85%"></div></div></div>
+        <div class="skill-card"><span>Penetration Testing (Dasar)</span><div class="bar"><div class="fill" data-width="70%"></div></div></div>
+        <div class="skill-card"><span>Git &amp; CI/CD</span><div class="bar"><div class="fill" data-width="75%"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Proyek</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-ba25f099-5ed2-4b4a-be00-581a0d7752c6.jpg" alt="Home Lab">
+          <div class="project-info">
+            <h3>Home Lab Server</h3>
+            <p>Membangun lab pribadi dengan Proxmox, VM Linux, dan monitoring Grafana untuk simulasi infrastruktur.</p>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-d24d6f03-4249-4100-ab06-af6d89ad2a30.jpg" alt="Hardening">
+          <div class="project-info">
+            <h3>Server Hardening</h3>
+            <p>Penerapan SSH key, fail2ban, firewall UFW, dan audit log pada server produksi untuk memperketat keamanan.</p>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-66e4b80b-bc2c-444a-a415-b7fd1173464f.jpg" alt="Monitoring">
+          <div class="project-info">
+            <h3>Monitoring &amp; Alerting</h3>
+            <p>Setup Zabbix + Telegram alert untuk memantau uptime dan resource server secara real-time.</p>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+     <!-- CERTIFICATES -->
+  <section id="certificates" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Sertifikat</h2>
+      <div class="projects-grid"> 
+        <!-- Sertifikat 1 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-4933cae7-b5d3-4893-81d2-229b6e6eba64.jpg" alt="Sertifikat Training">
+          <div class="project-info">
+            <h3>Sertifikat Training Comptia Security+ </h3>
+            <p>IDN Networking</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+        <!-- Sertifikat 2 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-20cd922f-efad-432e-bb14-18a62b22b566.jpg" alt="Sertifikat Apresiasi">
+          <div class="project-info">
+            <h3>Sertifikat Apresiasi</h3>
+            <p>Diskominfo Kukarkab</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+        <!-- Sertifikat 3 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-2e5c7893-cced-4c1b-919f-038b0641dd9a.jpg" alt="Sertifikat Apresiasi">
+          <div class="project-info">
+            <h3>Sertifikat Apresiasi</h3>
+            <p>Diskominfo Banyuwangi</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+      <!-- Sertifikat 4 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-393c7ca3-c838-4691-ac29-0d836c86b779.jpg" alt="Sertifikat Apresiasi">
+          <div class="project-info">
+            <h3>Sertifikat Apresiasi</h3>
+            <p>Perum Perhutani</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+ <!-- Sertifikat 5 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-b2150f05-2a5d-4ace-aa0c-69fb0c1eb739.jpg" alt="Sertifikat Apresiasi">
+          <div class="project-info">
+            <h3>Sertifikat Apresiasi</h3>
+            <p>BSSN</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+
+<!-- Sertifikat 6 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-46fb363f-d76a-49f3-b0dd-bc4137cb1293.jpg" alt="Sertifikat Pembimbing">
+          <div class="project-info">
+            <h3>Sertifikat Pembimbing LKS Tingkat Kabupaten Gresik</h3>
+            <p>Dinas Pendidikan Kabupaten Gresik</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+<!-- Sertifikat 7 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-ddd9849c-ae83-462e-a66c-c0a830a54687.jpg" alt="Sertifikat Pembimbing">
+          <div class="project-info">
+            <h3>Sertifikat Pembimbing LKS Tingkat Provinsi Jawa Timur</h3>
+            <p>Dinas Pendidikan Tingkat Provinsi</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+        <!-- Sertifikat 8 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-9330c81e-913e-4835-8552-ef4d726e3c0e.jpg" alt="Sertifikat Course">
+          <div class="project-info">
+            <h3>Sertifikat Course</h3>
+            <p>Hackviser</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2026</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+<!-- Sertifikat 9 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-e72706d8-7192-47db-8adb-5e18802a8a14.jpg" alt="Sertifikat Course">
+          <div class="project-info">
+            <h3>Sertifikat Course</h3>
+            <p>Red Team Leaders</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2025</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+  <!-- Sertifikat 10 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-29-5ae9a1ff-88f7-4e8e-a104-b5b7620c34bf.jpg" alt="Sertifikat Course">
+          <div class="project-info">
+            <h3>Sertifikat Pembimbing</h3>
+            <p>Dinas Pendidikan Provinsi Jawa Timur</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2025</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+    
+   <!-- Sertifikat 11 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-30-e1a6b2e6-8e44-4229-bb06-fb1f15227ce7.jpg" alt="Sertifikat Course">
+          <div class="project-info">
+            <h3>Sertifikat Pembimbing</h3>
+            <p>Institut Teknologi Sepuluh November(ITS)</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2025</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+
+<!-- Sertifikat 12 -->
+        <div class="project-card">
+          <img src="https://cdn.phototourl.com/anon/2026-11-30-6852d5f6-d0ea-4e87-bee1-ba855412fcdd.jpg" alt="Sertifikat Course">
+          <div class="project-info">
+            <h3>Sertifikat Honorable Mention</h3>
+            <p>Institut Teknologi Sepuluh November(ITS)</p>
+            <p style="font-size: 0.85rem; margin-bottom: 0.8rem; color: #888;">Tahun 2025</p>
+            <a href="#" class="link">Lihat Sertifikat →</a>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Kontak</h2>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Nama" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" rows="5" placeholder="Pesan" required></textarea>
+        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+      </form>
+      <p id="formMsg" class="form-msg"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Fadliansyah Alif Rifaldi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
